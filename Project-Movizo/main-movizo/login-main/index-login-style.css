@@ -1,0 +1,86 @@
+/* Global Styles */
+:root {
+  --primary: #141414;
+  --secondary: #e50914;
+  --accent: #ffffff;
+  --text-light: #b3b3b3;
+  --card-bg: #181818;
+}
+/* all eliement to give this tage */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+/* body  */
+body {
+  background-color: var(--primary);
+  color: var(--accent);
+  line-height: 1.6;
+}
+/* login page */
+.login-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-console {
+  border-radius: 1rem;
+  background-color: #1d1d1d;
+  height: 45rem;
+  width: 45rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: white solid 0.2rem;
+  text-align: center;
+  text-transform: capitalize;
+  font-size: 2rem;
+  font-weight: 600;
+}
+/* login informacher */
+.paragrafe_login_page_header {
+  margin-bottom: 10rem;
+  text-shadow: 0px 0px 2px #000000;
+}
+/* Username & login header input */
+#user-login {
+  text-align: center;
+  height: 4rem;
+  width: 40rem;
+  background-color: #b3b3b3;
+  color: black;
+  border-radius: 1.5rem;
+  font-weight: 800;
+  font-size: large;
+}
+/* Password header login */
+#password-strong-login {
+  text-align: center;
+  height: 4rem;
+  width: 40rem;
+  background-color: #b3b3b3;
+  color: black;
+  margin-top: 1.5rem;
+  border-radius: 1.5rem;
+  font-weight: 800;
+  font-size: large;
+}
+/* login page button */
+.login_button_inside_page {
+  height: 4rem;
+  width: 20rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  border-radius: 1.5rem;
+  background-color: #ffce96;
+  font-weight: 800;
+  font-size: large;
+  cursor: grab;
+}
+/* form login & username & password */
+.login-from {
+  margin-bottom: 1.5rem;
+}
